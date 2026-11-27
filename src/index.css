@@ -1,3 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@font-face {
+  font-family: "Avant Garde";
+  src: url("/fonts/AvantGarde.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+
+@layer base {
+  body,
+  html {
+    @apply text-base antialiased bg-dark text-primary font-display md:text-md lg:text-lg;
+  }
+}
