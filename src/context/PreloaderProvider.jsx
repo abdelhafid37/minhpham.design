@@ -7,13 +7,6 @@ function PreloaderProvider({ children }) {
   const [hasEntered, setHasEntered] = useState(false);
   const pendingLoaders = useRef(0);
 
-  // const registerLoader = useCallback(() => {
-  //   pendingLoaders.current++;
-  // }, []);
-  // const unregisterLoader = useCallback(() => {
-  //   if (pendingLoaders.current > 0) pendingLoaders.current--;
-  // }, []);
-
   const registerLoader = useCallback((timeout = DEFAULT_TIMEOUT_MS) => {
     pendingLoaders.current++;
     let released = false;
