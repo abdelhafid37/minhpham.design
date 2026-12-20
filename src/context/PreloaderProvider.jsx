@@ -4,7 +4,8 @@ import PreloaderContext from "./PreloaderContext";
 const DEFAULT_TIMEOUT_MS = 10000;
 
 function PreloaderProvider({ children }) {
-  const [hasEntered, setHasEntered] = useState(false);
+  // TODO: recover site entered state to default (false) when finished developing the website
+  const [hasEntered, setHasEntered] = useState(true);
   const pendingLoaders = useRef(0);
 
   const registerLoader = useCallback((timeout = DEFAULT_TIMEOUT_MS) => {
