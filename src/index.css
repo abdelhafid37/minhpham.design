@@ -14,6 +14,15 @@
 @layer base {
   body,
   html {
-    @apply text-base antialiased bg-dark text-primary font-display md:text-md lg:text-lg;
+    @apply text-base antialiased bg-dark text-primary font-display md:text-md md:touch-pan-y md:min-h-full lg:text-lg;
+  }
+
+  body *,
+  html * {
+    @apply select-none;
+  }
+
+  svg {
+    @apply align-middle;
   }
 }
